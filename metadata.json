@@ -1,0 +1,6 @@
+{
+  "name": "vala fashion",
+  "description": "votre  garde robe intelligente",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

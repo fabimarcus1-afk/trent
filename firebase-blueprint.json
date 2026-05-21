@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "DressingItem": {
+      "title": "DressingItem",
+      "description": "Un vêtement dans le dressing de l'utilisateur",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Nom du vêtement",
+          "maxLength": 100
+        },
+        "category": {
+          "type": "string",
+          "description": "Catégorie du vêtement",
+          "enum": ["hauts", "bas", "chaussures", "accessoires"]
+        },
+        "image": {
+          "type": "string",
+          "description": "URL de l'image du vêtement",
+          "format": "uri"
+        },
+        "userId": {
+          "type": "string",
+          "description": "ID de l'utilisateur propriétaire"
+        },
+        "createdAt": {
+          "type": "timestamp"
+        },
+        "updatedAt": {
+          "type": "timestamp"
+        }
+      },
+      "required": ["name", "category", "image", "userId", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "dressingItems/{itemId}": {
+      "schema": {
+        "$ref": "#/entities/DressingItem"
+      },
+      "description": "Collection de vêtements des utilisateurs. Un vêtement appartient à un utilisateur."
+    }
+  }
+}
