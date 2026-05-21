@@ -3,6 +3,10 @@ import path from "path";
 import { createServer as createViteServer } from "vite";
 import { GoogleGenAI } from "@google/genai";
 import cors from "cors";
+import { config } from "dotenv";
+
+// Load environment variables from .env file
+config();
 
 // Catalog of high-quality clothing images for the "Google Lens" style matching
 const CLOTHING_CATALOG = [
